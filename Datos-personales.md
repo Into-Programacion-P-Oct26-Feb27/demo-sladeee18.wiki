@@ -1,8 +1,8 @@
 # Ciudad de naciminto: 
-* Loja
+* LOJA
 
 # Ciudad de residencia:
-*  Loja
+*  LOJA
 # Colegio:
 *  Bernardo Valdivieso
 # Especialidad:
