@@ -1,11 +1,11 @@
 # Ciudad de naciminto: 
->  Loja
+* Loja
 
 # Ciudad de residencia:
-> Loja
+*  Loja
 # Colegio:
-> Bernardo Valdivieso
+*  Bernardo Valdivieso
 # Especialidad:
-> Bachillerato Unficado
+*  Bachillerato Unficado
 # Edad:
-> 18
+* 18
