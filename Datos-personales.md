@@ -3,7 +3,7 @@
 # Ciudad de residencia:
 loja
 # Colegio:
-Bernardo Vladivieso
+Bernardo Valdivieso
 # Especialidad:
 Bachillerato Unficado
 # Edad:
